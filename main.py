@@ -10,8 +10,8 @@ import os
 from pathlib import Path
 
 EXCUSE = (
-    "Sorry I'm late: my cat is on my warm shoes, unblinking, and moving "
-    "her breaks the treaty I promised her last night - I'm missing "
+    "Sorry I'm late: my cat sat on my warm shoes, unblinking; moving "
+    "her breaks the treaty I promised her last night, so I'm missing "
     "standup for diplomacy."
 )
 
